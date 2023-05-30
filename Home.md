@@ -1,7 +1,7 @@
 # ProjectWebTech2023
 ---
 ## Usage
-connect to website using [this link](https::/server-of-team9.pxl.bjth.xyz/)
+connect to website using [this link](https://server-of-team9.pxl.bjth.xyz/)
 
 
 ## Setup server
